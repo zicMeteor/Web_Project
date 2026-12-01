@@ -1,0 +1,25 @@
+body {
+    margin: 0;
+    background: #f6f6f4;
+    color: black;
+}
+
+.header{
+    display : flex;
+    padding: 16px;
+    border-bottom: 1px solid #e2e2de;
+    background-color: white;
+}
+
+.header h1{
+    margin: 0;
+    font-size: 40px;
+}
+
+.timetable{
+    padding: 30px;
+    background: white;
+    border: 1px solid white;
+}
+
+
