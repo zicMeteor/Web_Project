@@ -46,11 +46,18 @@ main{
 
 
 .timetable{
-    display: flex;
+    overflow: hidden;
     gap: 24px;
     padding: 30px;
     border: 1px solid white;
-    background: white
+    background: white;
+}
+
+.timetable table{
+    float: left;
+    width: 75%;
+    border-collapse: collapse;
+    table-layout: fixed;
 }
 
 .timetable th,
@@ -75,7 +82,8 @@ main{
 }
 
 .summary{
-    width: 260px;
+    float: right;
+    width: 22%;
 }
 
 .summary h3{
