@@ -92,6 +92,62 @@ function showCombo(n){
         names[names.length] = list[results[n][i]].name;
     }
     console.log("조합" + (n+1), names);
+
+
+        // 1. 표 비우기
+    let trs = document.querySelectorAll("#tt-body tr");
+    for(let r=0; r<trs.length; r++){
+        let tds = trs[r].querySelectorAll("td");
+        for(let c=0; c<tds.length; c++){
+            tds[c].textContent = "";
+            tds[c].setAttribute("class", "");
+        }
+    }
+
+    // 2. 조합 n의 과목마다, 슬롯마다, 9~17시 줄마다 확인
+    for(let i=0; i<results[n].length; i++){
+        let course = list[results[n][i]];
+
+        for(let j=0; j<course.slots.length; j++){
+            let s = course.slots[j];
+
+            for(let h=9; h<=17; h++){
+
+                let lo = h*60;
+                if( s.startMin > lo ){
+                    lo = s.startMin;
+                }
+
+                let hi = h*60+60;
+                if( s.endMin < hi ){
+                    hi = s.endMin;
+                }
+
+                if( hi - lo >= 30 ){
+                    let td = trs[h - 9].querySelectorAll("td")[s.dayIdx];
+                    td.textContent = course.name;
+                    td.setAttribute("class", "course-" + (i+1));
+                }
+            }
+        }
+    }
+
+    // 3. 정리 영역
+    let sumTitle = document.getElementById("sum-title");
+    let sumCredit = document.getElementById("sum-credit");
+    let sumList = document.getElementById("sum-list");
+
+    sumTitle.textContent = "조합"+ (n+1);
+    let total = 0;
+    let items = "";
+    for(let i=0; i<results[n].length; i++){
+        let course = list[results[n][i]];
+        total += course.credit;
+        items += '<li><span class="swatch course-' + (i+1) + '"></span>' + course.name + ' · ' + course.credit + '학점</li>';
+    }
+    sumCredit.textContent = "총 " + total + "학점";
+    sumList.innerHTML = items;
+
 }
 
 if(results.length == 0){
