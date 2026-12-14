@@ -73,13 +73,13 @@ input{
 }
 
 button{
-
-    height: 0 20px;
     font-size: 15px;
     color: white;
     background: #1d4ed8;
     border: none;
     cursor: pointer;
+
+    padding: 0 16px;
 }
 
 button:hover {

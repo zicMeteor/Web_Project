@@ -37,6 +37,7 @@ button{
     color: black;
     background-color: white;
     border: 1px solid #c8c8c2;
+    cursor: pointer;
 }
 
 main{
@@ -108,3 +109,28 @@ main{
     margin-bottom: 10px;
     font-size: 15px;
 }
+
+#result-mess{ 
+    color: #c0392b; 
+}
+
+#goal-title{
+    padding: 0 20px;
+}
+
+
+
+
+
+
+
+/* ai사용 */
+.timetable thead th:first-child{ width: 50px; }
+button.active{ color: white; background: #1d4ed8; border-color: #1d4ed8; }
+.swatch{ display: inline-block; width: 14px; height: 14px; margin-right: 8px; vertical-align: middle; }
+.course-1{ background: #dbeafe; color: #1e3a8a; }
+.course-2{ background: #fef3c7; color: #78350f; }
+.course-3{ background: #dcfce7; color: #14532d; }
+.course-4{ background: #fce7f3; color: #831843; }
+.course-5{ background: #e0e7ff; color: #312e81; }
+.course-6{ background: #ffedd5; color: #7c2d12; }

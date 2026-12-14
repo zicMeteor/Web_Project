@@ -5,7 +5,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>수강 신청 조합</title>
 
-    <link rel="stylesheet" href="/css/timetable.css">
+    <link rel="stylesheet" href="../css/timetable.css">
 </head>
 <body>
     
@@ -28,11 +28,10 @@
     </header>
 
     <div>
-        <h2>목표 18학점 조합</h2>
+        <h2 id="goal-title">목표 0학점 조합</h2>
         <p>시간이 겹치지 않고 학점이 정확히 맞는 조합</p>
-        <button>조합1</button>
-        <button>조합2</button>
-        <button>조합3</button>
+        <div id="combo-btn"></div>
+        <p id="result-mess"></p>
     </div>
 
     <main>
@@ -49,7 +48,7 @@
                     </tr>
                 </thead>
 
-                <tbody>
+                <tbody id="tt-body">
                     <tr>
                         <th>09</th>
                         <td></td>
@@ -142,26 +141,16 @@
                 </tbody>
             </table>
 
-            <div class ="summary">
-                <h3>조합</h3>
-                <p>총 18 학점</p>
-                <ul>
-                    <li>
-                        자료구조·3학점
-                    </li>
-
-                    <li>
-                        웹프로그래밍·3학점
-                    </li>
-
-                    <li>
-                        딥러닝·3학점
-                    </li>
-                </ul>
+            <div class="summary">
+                <h3 id="sum-title">조합</h3>
+                <p id="sum-credit">총 0 학점</p>
+                <ul id="sum-list"></ul>
             </div>
         </section>
     </main>
-
+    
+    <script src="../js/data.js"></script>
+    <script src="../js/timetable.js"></script>
 
 </body>
 </html>
