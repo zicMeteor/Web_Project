@@ -89,7 +89,6 @@ makeBtn.addEventListener("click", function() {
         return ;
     }
 
-
     // AI사용
     //조합버튼 누르면 이동
     sessionStorage.setItem("count", ids.length);
