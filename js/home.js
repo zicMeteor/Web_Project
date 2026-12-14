@@ -88,6 +88,16 @@ makeBtn.addEventListener("click", function() {
         message.style.color = "red";
         return ;
     }
+
+
+    // AI사용
+    //조합버튼 누르면 이동
+    sessionStorage.setItem("count", ids.length);
+    for(let i=0; i<ids.length; i++){
+        sessionStorage.setItem("id" + i, ids[i]);
+    }
+    sessionStorage.setItem("target", goal);
+    location.href = "timetable.html";
 })
 
 // 리셋 버튼
@@ -95,3 +105,4 @@ resetBtn.addEventListener("click", function() {
     ids = [];
     redraw();
 });
+
