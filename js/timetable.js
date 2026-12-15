@@ -67,7 +67,9 @@ function search(index, depth, sum){
     search(index+1, depth, sum);
 }
 
-search(0, 0, 0);
+if(target > 0){
+    search(0, 0, 0);
+}
 
 // 결과 안내와 조합 버튼
 let goalTitle = document.getElementById("goal-title");
@@ -87,12 +89,6 @@ function showCombo(n){
             btns[i].setAttribute("class", "");
         }
     }
-    let names = [];
-    for(let i=0; i<results[n].length; i++){
-        names[names.length] = list[results[n][i]].name;
-    }
-    console.log("조합" + (n+1), names);
-
 
         // 1. 표 비우기
     let trs = document.querySelectorAll("#tt-body tr");
